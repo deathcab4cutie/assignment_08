@@ -58,6 +58,7 @@ def points_in_zips(frame: pd.DataFrame, lat: str, lon: str,
                               crs=LATLON_CRS)
     joined = gpd.sjoin(points, zips[["zip", "geometry"]], how="left",
                        predicate="within")
+    joined = joined[~joined.index.duplicated()]
     return joined["zip"].reindex(frame.index)
 
 
