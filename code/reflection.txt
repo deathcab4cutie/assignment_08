@@ -32,3 +32,12 @@ To find the center (centroid) of each ZIP, I had to change the projection to
 meters first because the degrees are not the same size in every direction. This
 makes the centroid a little off in degrees while the meters are the same size
 everywhere.
+
+The violin plot showed me most orders at every shop are about $5–6, a 
+coffee and maybe a snack; however, Westcott has a long tail up to
+$49.75(Those are big weekend brunch orders). At Westcott, "near home"
+orders on weekends average $21.58, compared with $5.65 on weekdays,
+which a table of averages would not show.
+
+Something that was hard for me was the seaborn charts in streamlit.
+I want to pracice organizing data like this again.
